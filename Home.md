@@ -3,7 +3,7 @@ Homeless is a project born to help people in difficulty with their renters. The 
 
 # API
 Down below are available the API docs:  
-[API references](https://github.com/daniele3b/HomeLess/wiki/APIs-References)
+[API references](https://github.com/daniele3b/HomeL2/wiki/APIs-References)
 
 # PROJECT ARCHITECTURE
 The system structure is divided into three parts:
@@ -12,7 +12,7 @@ The system structure is divided into three parts:
 2. **Homeless**: This block of the architecture is the broker between Frontend block and Homel_i blocks.
 3. **Homel_i**: These blocks of the architecture are the services offered to users. Each block allows users to take advantage of a different service.
 
-More information can be found: [Project architecture](https://github.com/daniele3b/HomeLess/wiki/Project-Architecture)
+More information can be found: [Project architecture](https://github.com/daniele3b/HomeL2/wiki/Project-Architecture)
 
 # EXTERNAL DEPENDENCIES 
 * [Pandoc](https://pandoc.org/)
